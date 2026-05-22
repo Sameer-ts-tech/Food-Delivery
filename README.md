@@ -1,55 +1,74 @@
-# ✨ GlassNotes — Premium Note-Taking Experience
+# Food Delivery App (Expo + TypeScript)
 
-GlassNotes is a modern, high-performance note-taking application built with **React Native** and **Expo**. It features a stunning **Glassmorphism UI**, seamless dark mode transitions, and a robust state management system to keep your thoughts organized in style.
+A simple food-delivery demo mobile app built with Expo Router, React Native and TypeScript. It demonstrates onboarding, authentication, restaurant browsing, search, cart management, and order history.
 
----
+## Features
 
-## 🚀 Key Features
+- Onboarding flow and user authentication (login/register)
+- Browse restaurants and view detailed menus
+- Search restaurants and dishes
+- Add/remove items to cart and place orders
+- View past orders and order details
+- Profile, settings and help screens
 
-- 💎 **Glassmorphism UI**: Beautifully frosted note cards using `expo-glass-effect`.
-- 🌓 **Dynamic Theming**: Smooth toggle between Light and Dark modes with system-aware defaults.
-- 🔍 **Real-time Search**: Instant filtering by title, content, or category tags.
-- 📌 **Note Pinning**: Keep your most important thoughts at the very top.
-- 🏷️ **Categorization**: Organize notes into *Personal*, *Work*, and *Learning* with color-coded tags.
-- 📊 **Writing Stats**: Live word count, character count, and estimated reading time.
-- 📱 **Responsive Design**: Optimized layouts for both phones and tablets (multi-column support).
-- 💾 **Persistent Storage**: Robust global state using React Context API.
+## Tech Stack
 
----
+- Expo & Expo Router
+- React Native
+- TypeScript
+- React Navigation
+- Context API for state (Auth, Cart)
 
-## 📦 Installation & Setup
+## Quick Start
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Sameer-ts-tech/Notes-App.git
-   ```
+Prerequisites: Node.js (LTS), npm or Yarn, and Expo CLI installed globally (`npm i -g expo-cli`).
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+Install dependencies:
 
-3. **Start the development server**
-   ```bash
-   npx expo start
-   ```
-
----
-
-## 📂 Project Structure
-
-```text
-Notes/
-├── src/
-│   ├── app/            # Expo Router screens (index, editor)
-│   ├── components/     # Reusable UI components
-│   ├── context/        # Global state (NotesContext)
-│   ├── constants/      # Theme, Sample Data, Configs
-│   └── store/          # Logic for persistent data
-├── assets/             # Images, fonts, and icons
-└── package.json        # Dependencies and scripts
+```
+npm install
+# or
+yarn
 ```
 
----
+Start the development server:
 
-*Built with ❤️ by Sameer*
+```
+npm run start
+# or
+yarn start
+```
+
+Run on a device or emulator:
+
+```
+npm run android   # open on Android emulator/device
+npm run ios       # open on iOS simulator (macOS)
+npm run web       # run web version
+```
+
+Available npm scripts (from `package.json`):
+
+- `start` — `expo start`
+- `reset-project` — `node ./scripts/reset-project.js`
+- `android` — `expo start --android`
+- `ios` — `expo start --ios`
+- `web` — `expo start --web`
+- `lint` — `expo lint`
+
+## Project Structure
+
+- `src/app/` — app entry & routing (`_layout.tsx`, `index.tsx`)
+- `src/context/` — app contexts (`AuthContext.tsx`, `CartContext.tsx`)
+- `src/screens/` — screen components (Home, Cart, Orders, Profile, etc.)
+- `assets/` — images, icons and static assets
+
+## Notes
+
+- This project uses Expo SDK and the `expo-router` router. Keep the Expo SDK version in `package.json` in sync with your local environment.
+- To build standalone binaries or publish, follow Expo's build guides: https://docs.expo.dev/
+
+## License
+
+MIT
+
